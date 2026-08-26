@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Destinos Turísticos del Mundo</title>
+<style>
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: 'Segoe UI', Arial, sans-serif;
+    background-color: #f4f6f8;
+    color: #333;
+  }
+
+  header {
+    background: linear-gradient(135deg, #0077b6, #00b4d8);
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+  }
+
+  header h1 {
+    font-size: 2.5rem;
+    margin-bottom: 10px;
+  }
+
+  header p {
+    font-size: 1.1rem;
+    opacity: 0.9;
+  }
+
+  .container {
+    max-width: 1200px;
+    margin: 40px auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+    gap: 30px;
+  }
+
+  .card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+
+  .card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+  }
+
+  .card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+  }
+
+  .card-content {
+    padding: 20px;
+  }
+
+  .card-content h2 {
+    color: #0077b6;
+    margin-bottom: 10px;
+    font-size: 1.4rem;
+  }
+
+  .card-content .ubicacion {
+    display: inline-block;
+    background-color: #e0f7fa;
+    color: #006064;
+    font-size: 0.85rem;
+    padding: 4px 10px;
+    border-radius: 20px;
+    margin-bottom: 12px;
+    font-weight: bold;
+  }
+
+  .card-content p {
+    font-size: 0.95rem;
+    line-height: 1.5;
+    color: #555;
+  }
+
+  footer {
+    text-align: center;
+    padding: 25px;
+    background-color: #023047;
+    color: white;
+    margin-top: 40px;
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>🌍 Destinos Turísticos del Mundo</h1>
+  <p>Explora 10 lugares con historia, cultura y belleza incomparable</p>
+</header>
+
+<div class="container">
+
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1526392060635-9d6019884377?w=600" alt="Machu Picchu">
+    <div class="card-content">
+      <h2>Machu Picchu</h2>
+      <span class="ubicacion">📍 Cusco, Perú</span>
+      <p>Antigua ciudadela inca construida en el siglo XV, considerada una de las Siete Maravillas del Mundo Moderno. Fue redescubierta en 1911 y es un símbolo de la civilización inca.</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=600" alt="Torre Eiffel">
+    <div class="card-content">
+      <h2>Torre Eiffel</h2>
+      <span class="ubicacion">📍 París, Francia</span>
+      <p>Construida en 1889 por Gustave Eiffel para la Exposición Universal, se ha convertido en el símbolo más reconocido de Francia y un ícono mundial de la ingeniería.</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1548013146-72479768bada?w=600" alt="Cartagena de Indias">
+    <div class="card-content">
+      <h2>Cartagena de Indias</h2>
+      <span class="ubicacion">📍 Bolívar, Colombia</span>
+      <p>Ciudad amurallada fundada en 1533, declarada Patrimonio de la Humanidad por la UNESCO. Su centro histórico conserva arquitectura colonial y fortificaciones españolas.</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1548013146-72479768bada?w=601" alt="Coliseo Romano">
+    <div class="card-content">
+      <h2>Coliseo Romano</h2>
+      <span class="ubicacion">📍 Roma, Italia</span>
+      <p>Anfiteatro construido en el año 80 d.C., capaz de albergar hasta 50,000 espectadores para combates de gladiadores. Es el mayor anfiteatro construido por el Imperio Romano.</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1524492412937-b28074a5d7da?w=600" alt="Gran Muralla China">
+    <div class="card-content">
+      <h2>Gran Muralla China</h2>
+      <span class="ubicacion">📍 Pekín, China</span>
+      <p>Serie de fortificaciones construidas a lo largo de siglos para proteger el territorio chino de invasiones. Se extiende por más de 21,000 kilómetros.</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1470004914212-05527e49370b?w=600" alt="Taj Mahal">
+    <div class="card-content">
+      <h2>Taj Mahal</h2>
+      <span class="ubicacion">📍 Agra, India</span>
+      <p>Mausoleo de mármol blanco construido en 1632 por el emperador Shah Jahan en memoria de su esposa. Es un símbolo del amor eterno y obra maestra de la arquitectura mogol.</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1503917988258-f87a78e3c995?w=600" alt="Estatua de la Libertad">
+    <div class="card-content">
+      <h2>Estatua de la Libertad</h2>
+      <span class="ubicacion">📍 Nueva York, Estados Unidos</span>
+      <p>Regalo de Francia a Estados Unidos en 1886, simboliza la libertad y la democracia. Ha recibido a millones de inmigrantes que llegaban por barco a Nueva York.</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1590766940554-153f4b8a6bfb?w=600" alt="Petra">
+    <div class="card-content">
+      <h2>Petra</h2>
+      <span class="ubicacion">📍 Ma'an, Jordania</span>
+      <p>Antigua ciudad tallada en roca rosa por los nabateos hace más de 2,000 años. Fue un importante centro de comercio de caravanas en la ruta de la seda.</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1523482580672-f109ba8cb9be?w=600" alt="Santorini">
+    <div class="card-content">
+      <h2>Santorini</h2>
+      <span class="ubicacion">📍 Islas Cícladas, Grecia</span>
+      <p>Isla volcánica famosa por sus casas blancas y azules sobre acantilados. Su forma actual se debe a una gigantesca erupción volcánica ocurrida hace unos 3,600 años.</p>
+    </div>
+  </div>
+
+  <div class="card">
+    <img src="https://images.unsplash.com/photo-1518684079-3c830dcef090?w=600" alt="Cristo Redentor">
+    <div class="card-content">
+      <h2>Cristo Redentor</h2>
+      <span class="ubicacion">📍 Río de Janeiro, Brasil</span>
+      <p>Estatua Art Déco de 38 metros inaugurada en 1931 sobre el cerro del Corcovado. Es uno de los monumentos más reconocidos de Sudamérica y símbolo de Brasil.</p>
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  <p>&copy; 2026 Destinos Turísticos del Mundo. Todos los derechos reservados.</p>
+</footer>
+
+</body>
+</html>    
