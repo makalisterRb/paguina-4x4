@@ -31,6 +31,8 @@ No requiere instalación de dependencias ni un servidor de aplicaciones.
 
 Las fotografías se cargan desde URLs externas; requieren conexión a Internet.
 
+Las fichas de Wikimedia Commons incluyen los créditos y las licencias de las imágenes de [Cartagena](https://commons.wikimedia.org/wiki/File:Museo_Naval_del_Caribe.JPG), [Roma](https://commons.wikimedia.org/wiki/File:Colosseo_2020.jpg) y [Petra](https://commons.wikimedia.org/wiki/File:Petra,_Jordan_-The_Treasury.JPG).
+
 ## Autor
 
 **Rafael Barragán** · Estudiante de Ingeniería de Sistemas
